@@ -135,7 +135,7 @@ REQUEST_TIMEOUT=20
 ## Clone
 
 ```bash
-git clone <YOUR_GITHUB_REPO>
+git clone https://github.com/Amruthacagithub/guadrailed-llm-gateway
 cd project
 ```
 
@@ -422,19 +422,21 @@ The following scenarios were verified.
 Live URL
 
 ```
-<YOUR_RENDER_OR_RAILWAY_URL>
+https://guadrailed-llm-gateway.onrender.com/
 ```
 
 GitHub Repository
 
 ```
-<YOUR_GITHUB_REPOSITORY>
+https://github.com/Amruthacagithub/guadrailed-llm-gateway
 ```
 
 Loom Walkthrough
 
 ```
-<YOUR_LOOM_LINK>
+https://www.loom.com/share/0ab7d1f475c9457e9d9b4a908a60397f?t=245
+https://www.loom.com/share/629c4435c3ce4330a951921630d1292e 
+https://www.loom.com/share/45889980bc5643c99e78e5a2c7b62572               
 ```
 
 ---
